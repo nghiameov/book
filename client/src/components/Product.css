@@ -1,0 +1,88 @@
+.product {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  
+  .product:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.1);
+  }
+  
+  .product-link {
+    text-decoration: none;
+    color: inherit;
+  }
+  
+  .product-image {
+    object-fit: cover;
+  }
+  
+  .content {
+    background-color: #fff;
+  }
+  
+  .product-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+    transition: color 0.3s;
+    height: 65px;
+  }
+  
+  .product-title-link:hover {
+    color: #C92127;
+  }
+  
+  .product-pricing {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 8px;
+  }
+  
+  .sale-price {
+    color: #C92127;
+    font-weight: 600;
+    font-size: 18px;
+  }
+  
+  .discount {
+    background-color: #f8d7da;
+    color: #721c24;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 14px;
+  }
+  
+  .original-price .price {
+    color: #888;
+    font-size: 14px;
+  }
+  
+  .text-decoration{
+    text-decoration: line-through;
+    color: #333;
+  }
+  
+
+  .bg-buy {
+    background-color: #C92127;
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+    margin-top: 12px;
+    border-radius: 5px;
+    font-weight: 500;
+    transition: background-color 0.3s;
+  }
+  
+  .bg-buy:hover {
+    background-color: #a51820;
+  }
+  
+
+  .product-views{
+    color: #333;
+  }

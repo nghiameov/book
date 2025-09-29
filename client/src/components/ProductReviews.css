@@ -1,0 +1,47 @@
+.product-reviews {
+  margin-top: 20px;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
+
+.reviews-title {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.no-reviews {
+  font-size: 1rem;
+  color: #888;
+}
+
+.reviews-list {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.review-item {
+  border-bottom: 1px solid #ddd;
+  padding: 10px 0;
+}
+
+.review-content {
+  margin-bottom: 5px;
+}
+
+.review-comment {
+  font-size: 1rem;
+  color: #555;
+}
+
+.review-author {
+  font-size: 0.875rem;
+  color: #888;
+}
+
+.review-item:last-child {
+  border-bottom: none;
+}

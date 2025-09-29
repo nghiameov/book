@@ -1,0 +1,50 @@
+.review-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.title {
+    font-size: 2em;
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.intro-text {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+.section-title {
+    font-size: 1.5em;
+    font-weight: bold;
+    margin-top: 30px;
+    border-bottom: 2px solid #333;
+    padding-bottom: 5px;
+}
+
+.content {
+    font-size: 1em;
+    margin-top: 10px;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+@media (max-width: 768px) {
+    .title {
+        font-size: 1.5em;
+    }
+
+    .intro-text,
+    .content {
+        font-size: 1em;
+    }
+
+    .section-title {
+        font-size: 1.2em;
+    }
+}
